@@ -1,7 +1,5 @@
-
 require("./instrumentation");
 require("dotenv").config();
-
 
 const app = require('./app');
 const connectDB = require('./config/db');
@@ -13,8 +11,8 @@ const startServer = async () => {
   server.keepAliveTimeout = 65000;
   server.headersTimeout = 66000;
 };
+
 startServer().catch((error) => {
   console.error('Server startup failed:', error.message);
   process.exitCode = 1;
 });
-

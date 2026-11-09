@@ -25,3 +25,4 @@ describe("MarketHub Observability & Metrics Tests", () => {
     expect(response.body).toHaveProperty("success", true);
   });
 });
+

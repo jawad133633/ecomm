@@ -26,3 +26,4 @@ async function fixDb() {
 }
 
 fixDb().catch(console.error);
+
