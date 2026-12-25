@@ -732,8 +732,11 @@ export default function Home() {
     const nextBag = [...bag, { productId: product._id, name: product.name, price: product.price, imageUrl: product.imageUrl || demoProducts[0].imageUrl, storeName: product.store?.name || 'Independent shop' }];
     const next = nextBag.length;
     setBag(nextBag); setCart(next);
-    localStorage.setItem('markethub-cart-items', JSON.stringify(nextBag));
-    localStorage.setItem('markethub-cart', String(next));
+    try {
+      localStorage.setItem('markethub-cart-items', JSON.stringify(nextBag));
+      localStorage.setItem('markethub-cart', String(next));
+    } catch {}
+    window.dispatchEvent(new Event('market-cart-updated'));
     setNotice(`${product.name} added to your bag`);
     window.setTimeout(() => setNotice(''), 2400);
   };

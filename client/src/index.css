@@ -2724,7 +2724,7 @@ img {
 
 /* Universal Responsive Base */
 html, body {
-  overflow-x: hidden !important;
+  overflow-x: clip !important;
   max-width: 100vw !important;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -2743,7 +2743,7 @@ img, video, canvas, svg {
 .marketplace {
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Tablet & Mobile Header & Navigation Polish */
